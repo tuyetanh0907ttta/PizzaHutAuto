@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AddCombo_FilterProductInStep</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>465a7e77-60c6-4931-b3de-40ce1fc24041</testCaseGuid>
+</TestCaseEntity>

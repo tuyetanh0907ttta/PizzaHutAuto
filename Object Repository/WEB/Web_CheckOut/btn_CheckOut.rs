@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_CheckOut</name>
+   <tag></tag>
+   <elementGuidId>90de8630-4a0d-41a0-bf95-ef1c903bf693</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id=&quot;container-div&quot;]/div/div[3]/div/div[2]/div[2]/div[4]/button</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[class='py-[12px] px-[24px] inline-flex items-center justify-center rounded-lg md:btn-active-animate-ping gap-[10px] bg-primary border border-transparent text-white disabled:bg-stroke disabled:pointer-events-none w-full</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <type>Main</type>
+      <value></value>
+      <webElementGuid>ad1b5b98-e4c4-4ae6-b06c-5aa5fc204ae9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
